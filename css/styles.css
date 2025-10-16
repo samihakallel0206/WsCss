@@ -1,0 +1,86 @@
+/* 2eme facon */
+/* @import url("https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"); */
+
+* {
+  /* background-color: blue; */
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: "Roboto", sans-serif;
+}
+/* barre de nav */
+.navBar {
+  padding: 10px;
+  background-color: bisque;
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  position:fixed;
+}
+
+.nav-list {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  li {
+    list-style: none;
+  }
+}
+.nav-link {
+  text-decoration: none;
+  color: rgba(255, 0, 0, 0.607);
+}
+/* subclass */
+.nav-link:hover {
+  color: rgb(255, 0, 0);
+}
+/* centrer un bloc */
+.apropos{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+/* form en grid */
+form{
+  display: grid;
+  grid-template-columns: 1fr;
+  gap:5px;
+  width: 50%;
+  margin: 2%;
+}
+/* footer */
+.site-footer{
+  background-color: rgba(127, 255, 212, 0.432);
+  padding: 20px;
+  height: 250px;
+  position:relative;
+  
+  img{
+    width: 100px;
+    position:absolute;
+    top:50px;
+    left:40%}
+  }
+
+
+  /* query media pour le coté responsive */
+
+  @media screen and (max-width:600px){
+    body{
+      background-color: blueviolet;
+      img{
+        display: none;
+      }
+    }
+
+  }
+  @media (min-width:601px) and (max-width:800px){
+    body{
+      background-color: rgb(196, 107, 24);
+      
+    }
+
+  }
+

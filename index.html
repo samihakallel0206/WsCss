@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- barre de titre -->
+    <title>Portfolio</title>
+    <link
+      rel="shortcut icon"
+      href="https://icons.iconarchive.com/icons/graphicloads/seo-services/256/services-portfolio-icon.png"
+      type="image/x-icon"
+    />
+
+    <!-- css externe -->
+    <link rel="stylesheet" href="/css/styles.css" />
+    <!-- link googlefont: 1ere façon -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- HEADER / NAVBAR -->
+    <header class="site-header">
+      <!-- navigation avec classes -->
+      <nav class="navBar" aria-label="Navigation principale">
+        <h3 class="brand">
+          Foulana
+          <span class="brand-last">Foulania</span>
+        </h3>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="#accueil">Accueil</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#apropos">À propos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#projets">Projets</a>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="#cv">CV</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main class="main">
+      <section id="accueil" class="section accueil container">
+        <h1 class="brand">Bienvenue</h1>
+        <p class="lead">
+          Je suis <strong>Foulana Foulania</strong>, ingénieure en informatique
+          et développeuse web. Je crée des interfaces claires et accessibles.
+        </p>
+      </section>
+
+      <section id="apropos" class="section apropos container">
+        <h2>À propos de moi</h2>
+        <h2>À propos de moi</h2>
+        <h2>À propos de moi</h2>
+
+        <p>
+          Basée à Tunis, je travaille surtout avec
+          <strong>HTML, CSS, JavaScript</strong> et <strong>React</strong>.
+          J'aime construire des expériences simples, rapides et belles.
+        </p>
+        <p class="brand">
+          Je participe à des projets open-source, j'anime des ateliers et je
+          partage mes ressources pédagogiques.
+        </p>
+
+        <img
+          class="profile-img"
+          src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?w=800"
+          alt="MaPhoto"
+        />
+      </section>
+
+      <section id="projets" class="section projets container">
+        <h2 class="section-title">Projets sélectionnés</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <img
+              class="project-img"
+              src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=800"
+              alt="To-Do app"
+            />
+            <h3 class="project-title">To-Do List (React)</h3>
+            <p class="project-desc">
+              Une application légère pour gérer les tâches quotidiennes avec
+              stockage local et filtres.
+            </p>
+          </article>
+
+          <article class="project-card">
+            <img
+              class="project-img"
+              src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800"
+              alt="Site recettes"
+            />
+            <h3 class="project-title">Site de recettes tunisiennes</h3>
+            <p class="project-desc">
+              Recherche d'ingrédients, fiches recettes et partage social.
+            </p>
+          </article>
+
+          <article class="project-card">
+            <img
+              id="project-img"
+              src="https://images.unsplash.com/photo-1581090700227-1e37b190418e?w=800"
+              alt="Portfolio"
+            />
+            <input type="text" />
+            <h3 class="project-title">Portfolio personnel</h3>
+            <p class="project-desc">
+              Site de présentation responsive avec animations et section
+              contact.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="cv" class="section cv container">
+        <h2 class="section-title">Expérience</h2>
+        <ul class="cv-list">
+          <li class="cv-item">
+            <strong>2024</strong> — Développeuse Front-End @ Web Studio
+          </li>
+          <li class="cv-item">
+            <strong>2023</strong> — Stagiaire @ Creative Agency
+          </li>
+        </ul>
+      </section>
+
+      <section id="contact" class="section contact container">
+        <h2 class="section-title">Contact</h2>
+        <form class="contact-form" action="#" method="post">
+          <label class="form-label" for="name">Nom complet</label>
+          <input
+            class="form-input"
+            type="text"
+            id="name"
+            name="name"
+            required
+            placeholder="entrer votre nom..."
+          />
+
+          <label class="form-label" for="email">E-mail</label>
+          <input
+            class="form-input"
+            type="email"
+            id="email"
+            name="email"
+            required
+          />
+
+          <label class="form-label" for="message">Message</label>
+          <textarea
+            class="form-input"
+            id="message"
+            name="message"
+            rows="5"
+            required
+          ></textarea>
+
+          <button class="btn-primary" type="submit">Envoyer</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-text">
+          © 2025 Foulana Foulania — Tous droits réservés
+        </p>
+        <img
+          src="https://media.tenor.com/GLTEmDf0B3wAAAAm/double-thumbs-up-emoticon-emoticon.webp"
+          alt="smiles"
+        />
+        <p class="footer-text">Tous droits réservés</p>
+      </div>
+    </footer>
+  </body>
+</html>
